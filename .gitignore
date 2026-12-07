@@ -1,0 +1,16 @@
+# Internal project documents belong in the private repository.
+/ARVIS-Teknoloji-Secimi.md
+/PROTOTIP-PLANI.md
+/poc-spec.md
+/teknik-tasarim.md
+/urun-kapsami.md
+/internal/
+/private/
+
+# Local credentials and machine-specific files.
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.DS_Store
