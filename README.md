@@ -32,7 +32,7 @@ The screen below is an **interface design prototype** with synthetic data and a 
 
 A workspace for selecting the part and inspection plan, checking station readiness and reviewing the captured view.
 
-![ARVIS inspection station design prototype with a schematic plate and inspection readiness checks](assets/previews/inspection-station.png)
+![ARVIS inspection station design prototype with a schematic plate and inspection readiness checks](assets/previews/inspection-station-en.png)
 
 ## Development status
 
